@@ -8,8 +8,8 @@
 
 I work on the layer between a model and the GPUs that serve it: clusters, delivery pipelines, caches, and telemetry.
 
-- **At AMD's AI Group:** the Kubernetes platform behind a multi-cloud GPU fleet, covering GitOps delivery, observability, secrets management, and model and image caching.
-- **Upstream in [llm-d](https://github.com/llm-d/llm-d):** the open-source, Kubernetes-native stack for distributed LLM inference, where I work on request tracing, autoscaling CI, and serving on AMD GPUs.
+- **At AMD's AI Group**, that is the Kubernetes platform behind a multi-cloud GPU fleet: GitOps delivery, observability, secrets management, and model and image caching.
+- **In [llm-d](https://github.com/llm-d/llm-d)**, the open-source stack for distributed LLM inference, I work on request tracing, autoscaling CI, and serving on AMD GPUs.
 
 <br>
 
@@ -101,7 +101,7 @@ Earlier tutorials cover **External Secrets Operator, Vault, Argo CD, KEDA, build
   <picture>
     <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
-    <img src="assets/toolkit-light.svg" width="100%" alt="Inference and serving: llm-d, vLLM, KServe, ROCm, MoRI, RDMA. GPU platforms and delivery: Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm. Signals, data, and cloud: OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch, AWS. Code: Go, Python, Java.">
+    <img src="assets/toolkit-light.svg" width="100%" alt="Inference and serving: llm-d, vLLM, KServe, ROCm, MoRI, RDMA. GPU platforms and delivery: Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm. Observability, data, and cloud: OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch, AWS. Code: Go, Python, Java.">
   </picture>
 </p>
 
