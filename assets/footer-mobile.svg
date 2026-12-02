@@ -22,12 +22,12 @@
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <g class="L">
-<text class="mono lbl muted" x="0" y="20">200 OK  stream complete</text>
+<text class="mono lbl muted" x="0" y="20"><tspan fill="#1a7f37">200 OK</tspan>  stream complete</text>
 <line x1="189.7" y1="15.5" x2="273.4" y2="15.5" stroke="rgba(129,139,152,0.34)"/>
 <text class="mono lbl muted" x="380" y="20" text-anchor="end">data: [DONE]</text>
 </g>
 <g class="D">
-<text class="mono lbl muted" x="0" y="20">200 OK  stream complete</text>
+<text class="mono lbl muted" x="0" y="20"><tspan fill="#3fb950">200 OK</tspan>  stream complete</text>
 <line x1="189.7" y1="15.5" x2="273.4" y2="15.5" stroke="rgba(145,152,161,0.28)"/>
 <text class="mono lbl muted" x="380" y="20" text-anchor="end">data: [DONE]</text>
 </g>

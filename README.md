@@ -6,7 +6,10 @@
   </picture>
 </p>
 
-At AMD's AI Group, I work on the Kubernetes platform behind a **multi-cloud GPU fleet**: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for **distributed LLM inference**.
+I work on the layer between a model and the GPUs that serve it: clusters, delivery pipelines, caches, and telemetry.
+
+- **At AMD's AI Group:** the Kubernetes platform behind a multi-cloud GPU fleet, covering GitOps delivery, observability, secrets management, and model and image caching.
+- **Upstream in [llm-d](https://github.com/llm-d/llm-d):** the open-source, Kubernetes-native stack for distributed LLM inference, where I work on request tracing, autoscaling CI, and serving on AMD GPUs.
 
 <br>
 
