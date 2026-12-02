@@ -2,11 +2,11 @@
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Prateek Kumar. I build the infrastructure under distributed LLM inference. Senior Member of Technical Staff, AMD AI Group. llm-d contributor. New York.">
+    <img src="assets/hero-light.svg" width="100%" alt="Prateek Kumar. AI infrastructure for distributed LLM inference. GPU fleet platforms, request tracing, autoscaling, and long-context serving. Senior Member of Technical Staff, AMD AI Group. llm-d contributor. New York.">
   </picture>
 </p>
 
-I work on the platform layer that LLM inference runs on. At AMD's AI Group that means the Kubernetes platform behind a multi-cloud GPU fleet: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for distributed LLM inference.
+I work on **AI infrastructure**: the platform layer that LLM inference runs on. At AMD's AI Group that means the Kubernetes platform behind a **multi-cloud GPU fleet**: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for **distributed LLM inference**, where my work covers request tracing, autoscaling CI, and serving on AMD GPUs.
 
 ## <img src="assets/icon-work.svg" width="22" height="22" align="absmiddle" alt=""> Selected work
 

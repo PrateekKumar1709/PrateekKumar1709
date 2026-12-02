@@ -1,64 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 142" width="150" height="142" role="img" aria-label="Long-context serving with MoRI. Co-authored the llm-d and MoRI study of P/D disaggregation and expert parallelism for long context on AMD MI355X GPUs.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Long-context serving with MoRI. Co-authored the llm-d and MoRI study of P/D disaggregation and expert parallelism for long context on AMD MI355X GPUs.">
 <title>Long-context serving with MoRI. Co-authored the llm-d and MoRI study of P/D disaggregation and expert parallelism for long context on AMD MI355X GPUs.</title>
 <style>
 
 .L text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
 .L .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-.L .muted { fill: #57606a; }
-.L .faint { fill: #656d76; }
-.L .a1 { fill: #0f766e; }
-.L .a2 { fill: #4f46e5; }
-.L .a3 { fill: #b45309; }
+.L .sec { fill: #3d444d; }
+.L .muted { fill: #59636e; }
+.L .accent { fill: #0969da; }
 
-.L .k { font-size: 10px; letter-spacing: 0.8px; font-weight: 600; }
-.L .ti { font-size: 16px; font-weight: 700; }
-.L .bo { font-size: 13px; fill: #57606a; }
-.L .cta { font-size: 12.5px; font-weight: 600; }
-.L .arr { animation: nudge 1.8s ease-in-out infinite; }
-@keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
-.L .sh { animation: sh 3.2s ease-in-out infinite; }
-@keyframes sh { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.L .ti { font-size: 15.5px; font-weight: 600; letter-spacing: -0.2px; }
+.L .bo { font-size: 13px; }
+.L .cta { font-size: 13.5px; font-weight: 500; }
 
 
-.D text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+.D text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
 .D .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-.D .muted { fill: #9da7b3; }
-.D .faint { fill: #8b949e; }
-.D .a1 { fill: #2dd4bf; }
-.D .a2 { fill: #818cf8; }
-.D .a3 { fill: #fbbf24; }
+.D .sec { fill: #c3cad3; }
+.D .muted { fill: #9198a1; }
+.D .accent { fill: #4493f8; }
 
-.D .k { font-size: 10px; letter-spacing: 0.8px; font-weight: 600; }
-.D .ti { font-size: 16px; font-weight: 700; }
-.D .bo { font-size: 13px; fill: #9da7b3; }
-.D .cta { font-size: 12.5px; font-weight: 600; }
-.D .arr { animation: nudge 1.8s ease-in-out infinite; }
-@keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
-.D .sh { animation: sh 3.2s ease-in-out infinite; }
-@keyframes sh { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.D .ti { font-size: 15.5px; font-weight: 600; letter-spacing: -0.2px; }
+.D .bo { font-size: 13px; }
+.D .cta { font-size: 13.5px; font-weight: 500; }
 
 .D { display: none; }
 @media (prefers-color-scheme: dark) { .D { display: inline; } .L { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <g class="L">
-<defs><linearGradient id="mlcmori" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient></defs>
-<rect x="0.5" y="0.5" width="149" height="141" rx="12" fill="url(#mlcmori)" stroke="#d0d7de"/>
-<rect class="sh" x="14" y="14" width="34" height="4" rx="2" fill="#4f46e5"/>
-<text class="mono k" x="14" y="37" style="fill:#4f46e5">ARTICLE</text>
-<text class="ti" x="14" y="61">Long-context</text>
-<text class="ti" x="14" y="81">serving with</text>
-<text class="ti" x="14" y="101">MoRI</text>
-<path class="arr" d="M14 124 h14 m-5 -5 l5 5 l-5 5" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="150" height="150" rx="14" fill="rgba(129,139,152,0.10)"/>
+<text class="ti" x="15" y="36">Long-context</text>
+<text class="ti" x="15" y="56">serving with</text>
+<text class="ti" x="15" y="76">MoRI</text>
+<text class="cta accent" x="15" y="132">Article ›</text>
 </g>
 <g class="D">
-<defs><linearGradient id="mdcmori" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111a2e"/></linearGradient></defs>
-<rect x="0.5" y="0.5" width="149" height="141" rx="12" fill="url(#mdcmori)" stroke="#30363d"/>
-<rect class="sh" x="14" y="14" width="34" height="4" rx="2" fill="#818cf8"/>
-<text class="mono k" x="14" y="37" style="fill:#818cf8">ARTICLE</text>
-<text class="ti" x="14" y="61">Long-context</text>
-<text class="ti" x="14" y="81">serving with</text>
-<text class="ti" x="14" y="101">MoRI</text>
-<path class="arr" d="M14 124 h14 m-5 -5 l5 5 l-5 5" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect width="150" height="150" rx="14" fill="rgba(145,152,161,0.12)"/>
+<text class="ti" x="15" y="36">Long-context</text>
+<text class="ti" x="15" y="56">serving with</text>
+<text class="ti" x="15" y="76">MoRI</text>
+<text class="cta accent" x="15" y="132">Article ›</text>
 </g>
 </svg>
