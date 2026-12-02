@@ -23,18 +23,18 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @keyframes gpu { 0%,100% { opacity: .28; } 50% { opacity: 1; } }
 .flow { stroke-dasharray: 6 10; animation: flow 1.2s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -16; } }
-@keyframes r0 { 0%,6% { opacity: 0; transform: translateY(6px); } 10%,93% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-.t0 { animation: r0 12s ease-out infinite; }
-@keyframes r1 { 0%,17% { opacity: 0; transform: translateY(6px); } 21%,93% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-.t1 { animation: r1 12s ease-out infinite; }
-@keyframes r2 { 0%,28% { opacity: 0; transform: translateY(6px); } 32%,93% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-.t2 { animation: r2 12s ease-out infinite; }
-@keyframes r3 { 0%,39% { opacity: 0; transform: translateY(6px); } 43%,93% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-.t3 { animation: r3 12s ease-out infinite; }
-@keyframes r4 { 0%,50% { opacity: 0; transform: translateY(6px); } 54%,93% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-.t4 { animation: r4 12s ease-out infinite; }
-@keyframes cm { 0%,6% { transform: translate(-782px, 0px); opacity: 1; } 10% { transform: translate(-599px, 0px); } 17% { transform: translate(-599px, 0px); } 21% { transform: translate(-408px, 0px); } 28% { transform: translate(-408px, 0px); } 32% { transform: translate(-264px, 0px); } 39% { transform: translate(-264px, 0px); } 43% { transform: translate(-81px, 0px); } 50% { transform: translate(-81px, 0px); } 54% { transform: translate(0px, 0px); } 93% { transform: translate(0px, 0px); opacity: 1; } 99% { transform: translate(0px, 0px); opacity: 0; } 100% { transform: translate(-782px, 0px); opacity: 0; } }
-.cm { animation: cm 12s linear infinite; }
+@keyframes r0 { 0%,4% { opacity: 0; transform: translateY(6px); } 7%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t0 { animation: r0 16s ease-out infinite; }
+@keyframes r1 { 0%,10% { opacity: 0; transform: translateY(6px); } 13%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t1 { animation: r1 16s ease-out infinite; }
+@keyframes r2 { 0%,16% { opacity: 0; transform: translateY(6px); } 19%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t2 { animation: r2 16s ease-out infinite; }
+@keyframes r3 { 0%,22% { opacity: 0; transform: translateY(6px); } 25%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t3 { animation: r3 16s ease-out infinite; }
+@keyframes r4 { 0%,28% { opacity: 0; transform: translateY(6px); } 31%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t4 { animation: r4 16s ease-out infinite; }
+@keyframes cm { 0%,4% { transform: translate(-782px, 0px); opacity: 1; } 7% { transform: translate(-599px, 0px); } 10% { transform: translate(-599px, 0px); } 13% { transform: translate(-408px, 0px); } 16% { transform: translate(-408px, 0px); } 19% { transform: translate(-264px, 0px); } 22% { transform: translate(-264px, 0px); } 25% { transform: translate(-81px, 0px); } 28% { transform: translate(-81px, 0px); } 31% { transform: translate(0px, 0px); } 95% { transform: translate(0px, 0px); opacity: 1; } 99% { transform: translate(0px, 0px); opacity: 0; } 100% { transform: translate(-782px, 0px); opacity: 0; } }
+.cm { animation: cm 16s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
