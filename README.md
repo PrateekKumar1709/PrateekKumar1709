@@ -8,6 +8,8 @@
 
 At AMD's AI Group, I work on the Kubernetes platform behind a **multi-cloud GPU fleet**: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for **distributed LLM inference**.
 
+<br>
+
 ## <img src="assets/icon-work.svg" width="22" height="22" align="absmiddle" alt=""> Selected work
 
 <p align="center">
@@ -15,6 +17,8 @@ At AMD's AI Group, I work on the Kubernetes platform behind a **multi-cloud GPU 
   <a href="https://llm-d.ai/blog/serving-long-context-workloads-with-llm-d-and-mori"><picture><source media="(max-width: 600px)" srcset="assets/card-mori-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-mori-dark.svg"><img src="assets/card-mori-light.svg" width="32%" alt="Long-context serving with MoRI. Co-authored the llm-d and MoRI study of P/D disaggregation and expert parallelism for long context on AMD MI355X GPUs."></picture></a>
   <a href="https://github.com/llm-d/llm-d-infra/pull/243"><picture><source media="(max-width: 600px)" srcset="assets/card-nightly-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-nightly-dark.svg"><img src="assets/card-nightly-light.svg" width="32%" alt="Nightly tests on AMD GPUs. Added the reusable nightly e2e workflow for the AMD ROCm cluster and the WVA and KEDA + EPP nightlies."></picture></a>
 </p>
+
+<br>
 
 ## <img src="assets/icon-opensource.svg" width="22" height="22" align="absmiddle" alt=""> Open source
 
@@ -58,6 +62,8 @@ Community:
 
 </details>
 
+<br>
+
 ## <img src="assets/icon-writing.svg" width="22" height="22" align="absmiddle" alt=""> Writing
 
 - [Seeing Through the Stack: End-to-End and Fine-Grained Tracing in llm-d](https://llm-d.ai/blog/end-to-end-and-fine-grained-tracing-in-llm-d) (llm-d blog, August 2026, co-author)
@@ -77,10 +83,14 @@ Earlier tutorials cover **External Secrets Operator, Vault, Argo CD, KEDA, build
 
 </details>
 
+<br>
+
 ## <img src="assets/icon-projects.svg" width="22" height="22" align="absmiddle" alt=""> Side projects
 
 - [cloak](https://github.com/PrateekKumar1709/cloak): a local PII firewall for cloud models, powered by Lemonade (Go)
 - [policyguard](https://github.com/PrateekKumar1709/policyguard): a security and governance MCP server for AI agent deployments (Python)
+
+<br>
 
 ## <img src="assets/icon-toolkit.svg" width="22" height="22" align="absmiddle" alt=""> Technical toolkit
 
@@ -92,11 +102,15 @@ Earlier tutorials cover **External Secrets Operator, Vault, Argo CD, KEDA, build
   </picture>
 </p>
 
+<br>
+
 ## <img src="assets/icon-next.svg" width="22" height="22" align="absmiddle" alt=""> What I'm exploring next
 
 - **GPU scheduling:** topology-aware placement, gang scheduling, and admission control with Kueue.
 - **Inference elasticity:** workload-aware autoscaling, queueing, and capacity tradeoffs with KEDA and KServe.
 - **Distributed serving:** KV-cache placement, prefill/decode separation, and the interaction between routing and RDMA transport.
+
+<br>
 
 ## <img src="assets/icon-connect.svg" width="22" height="22" align="absmiddle" alt=""> Let's compare notes
 
