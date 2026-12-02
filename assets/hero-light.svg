@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-label="Prateek Kumar. I build the infrastructure under distributed LLM inference. Senior Member of Technical Staff, AMD AI Group. llm-d contributor. New York.">
+<title>Prateek Kumar. I build the infrastructure under distributed LLM inference. Senior Member of Technical Staff, AMD AI Group. llm-d contributor. New York.</title>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.muted { fill: #57606a; }
+.faint { fill: #656d76; }
+.a1 { fill: #0f766e; }
+.a2 { fill: #4f46e5; }
+.a3 { fill: #b45309; }
+
+.name { font-size: 44px; font-weight: 700; letter-spacing: -0.5px; }
+.sub { font-size: 19px; font-weight: 500; }
+.meta { font-size: 14px; }
+.lbl { font-size: 13px; }
+.tok { font-size: 13px; }
+.dot { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+.gpu { animation: gpu 2.4s ease-in-out infinite; }
+@keyframes gpu { 0%,100% { opacity: .28; } 50% { opacity: 1; } }
+.flow { stroke-dasharray: 6 10; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -16; } }
+@keyframes r0 { 0%,4% { opacity: 0; transform: translateY(6px); } 7%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t0 { animation: r0 16s ease-out infinite; }
+@keyframes r1 { 0%,10% { opacity: 0; transform: translateY(6px); } 13%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t1 { animation: r1 16s ease-out infinite; }
+@keyframes r2 { 0%,16% { opacity: 0; transform: translateY(6px); } 19%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t2 { animation: r2 16s ease-out infinite; }
+@keyframes r3 { 0%,22% { opacity: 0; transform: translateY(6px); } 25%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t3 { animation: r3 16s ease-out infinite; }
+@keyframes r4 { 0%,28% { opacity: 0; transform: translateY(6px); } 31%,95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.t4 { animation: r4 16s ease-out infinite; }
+@keyframes cm { 0%,4% { transform: translate(-782px, 0px); opacity: 1; } 7% { transform: translate(-599px, 0px); } 10% { transform: translate(-599px, 0px); } 13% { transform: translate(-408px, 0px); } 16% { transform: translate(-408px, 0px); } 19% { transform: translate(-264px, 0px); } 22% { transform: translate(-264px, 0px); } 25% { transform: translate(-81px, 0px); } 28% { transform: translate(-81px, 0px); } 31% { transform: translate(0px, 0px); } 95% { transform: translate(0px, 0px); opacity: 1; } 99% { transform: translate(0px, 0px); opacity: 0; } 100% { transform: translate(-782px, 0px); opacity: 0; } }
+.cm { animation: cm 16s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="lhbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient>
+<linearGradient id="lhac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<radialGradient id="lhgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4f46e5" stop-opacity="0.10"/><stop offset="1" stop-color="#4f46e5" stop-opacity="0"/></radialGradient>
+<clipPath id="lhclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="289" rx="14" fill="url(#lhbg)" stroke="#d0d7de"/>
+<g clip-path="url(#lhclip)"><circle cx="760" cy="60" r="230" fill="url(#lhgl)"/></g>
+<circle class="dot" cx="46" cy="44" r="5" fill="#1a7f37"/>
+<text class="mono lbl muted" x="60" y="48.5">POST /v1/chat/completions</text>
+<text class="mono lbl faint" x="262" y="48.5">stream: true</text>
+<text class="name" x="40" y="118">Prateek Kumar</text>
+<rect x="41" y="134" width="150" height="4" rx="2" fill="url(#lhac)"/>
+<text class="sub" x="40" y="170">I build the infrastructure under distributed LLM inference.</text>
+<text class="meta muted" x="40" y="197">Senior Member of Technical Staff, AMD AI Group  ·  llm-d contributor  ·  New York</text>
+<rect x="702" y="48" width="156" height="88" rx="10" fill="none" stroke="#d0d7de"/>
+<rect class="gpu" style="animation-delay:0.0s" x="716" y="62" width="26" height="26" rx="5.2" fill="#0f766e"/>
+<rect class="gpu" style="animation-delay:0.3s" x="750" y="62" width="26" height="26" rx="5.2" fill="#4f46e5"/>
+<rect class="gpu" style="animation-delay:0.6s" x="784" y="62" width="26" height="26" rx="5.2" fill="#0f766e"/>
+<rect class="gpu" style="animation-delay:0.9s" x="818" y="62" width="26" height="26" rx="5.2" fill="#4f46e5"/>
+<rect class="gpu" style="animation-delay:1.2s" x="716" y="96" width="26" height="26" rx="5.2" fill="#4f46e5"/>
+<rect class="gpu" style="animation-delay:1.5s" x="750" y="96" width="26" height="26" rx="5.2" fill="#0f766e"/>
+<rect class="gpu" style="animation-delay:1.8s" x="784" y="96" width="26" height="26" rx="5.2" fill="#4f46e5"/>
+<rect class="gpu" style="animation-delay:2.1s" x="818" y="96" width="26" height="26" rx="5.2" fill="#0f766e"/>
+<line class="flow" x1="40" y1="214" x2="840" y2="214" stroke="#d0d7de" stroke-width="1.5"/>
+<g class="t0"><rect x="40" y="232" width="173" height="30" rx="15.0" fill="#f6f8fa" stroke="#0f766e" stroke-width="1.2"/><text class="mono tok" x="126.5" y="251.5" text-anchor="middle">distributed tracing</text></g>
+<g class="t1"><rect x="223" y="232" width="181" height="30" rx="15.0" fill="#f6f8fa" stroke="#4f46e5" stroke-width="1.2"/><text class="mono tok" x="313.5" y="251.5" text-anchor="middle">long-context serving</text></g>
+<g class="t2"><rect x="414" y="232" width="134" height="30" rx="15.0" fill="#f6f8fa" stroke="#b45309" stroke-width="1.2"/><text class="mono tok" x="481.0" y="251.5" text-anchor="middle">autoscaling CI</text></g>
+<g class="t3"><rect x="558" y="232" width="173" height="30" rx="15.0" fill="#f6f8fa" stroke="#0f766e" stroke-width="1.2"/><text class="mono tok" x="644.5" y="251.5" text-anchor="middle">GPU fleet platforms</text></g>
+<g class="t4"><rect x="741" y="232" width="71" height="30" rx="15.0" fill="#f6f8fa" stroke="#4f46e5" stroke-width="1.2"/><text class="mono tok" x="776.5" y="251.5" text-anchor="middle">GitOps</text></g>
+<g class="cm"><rect class="cur" x="824" y="238.0" width="9" height="18" rx="1.5" fill="#0f766e"/></g>
+</svg>
