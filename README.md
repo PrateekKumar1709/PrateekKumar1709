@@ -25,27 +25,23 @@ I work on the layer between a model and the GPUs that serve it: clusters, delive
 
 ## <img src="assets/icon-opensource.svg" width="22" height="22" align="absmiddle" alt=""> Open source
 
-<details open>
-<summary><b>llm-d</b>: 11 merged pull requests across three repositories</summary>
-<br>
+**llm-d**: 11 merged pull requests across three repositories
 
-| Area | Pull request | Repo |
-| --- | --- | --- |
-| Tracing | [Add OpenTelemetry tracing to the coordinator](https://github.com/llm-d/llm-d-router/pull/2975) (Go) | `llm-d-router` |
-| Nightly CI | [Reusable nightly e2e workflow for the AMD ROCm cluster](https://github.com/llm-d/llm-d-infra/pull/243) | `llm-d-infra` |
-| Autoscaling CI | [AMD ROCm support for the Workload Variant Autoscaler nightly](https://github.com/llm-d/llm-d/pull/2467) | `llm-d` |
-| Autoscaling CI | [AMD ROCm WVA nightly workflows](https://github.com/llm-d/llm-d/pull/2469) | `llm-d` |
-| Autoscaling CI | [AMD ROCm deploy script for the KEDA + EPP nightly](https://github.com/llm-d/llm-d/pull/2583) | `llm-d` |
-| Model serving | [Persistent model cache component for AMD vLLM](https://github.com/llm-d/llm-d/pull/2153) | `llm-d` |
-| Autoscaling | [Match llm-d.ai/model-id to the served model name](https://github.com/llm-d/llm-d/pull/2310) | `llm-d` |
-| Monitoring | [Cover prometheus-operated in the Prometheus serving certificate](https://github.com/llm-d/llm-d/pull/2309) | `llm-d` |
+<p align="center">
+  <a href="https://github.com/llm-d/llm-d-router/pull/2975"><picture><source media="(max-width: 600px)" srcset="assets/pr-otel-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-otel-dark.svg"><img src="assets/pr-otel-light.svg" width="100%" alt="Add OpenTelemetry tracing to the coordinator (Go). Tracing. llm-d-router #2975, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d-infra/pull/243"><picture><source media="(max-width: 600px)" srcset="assets/pr-nightly-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-nightly-dark.svg"><img src="assets/pr-nightly-light.svg" width="100%" alt="Reusable nightly e2e workflow for the AMD ROCm cluster. Nightly CI. llm-d-infra #243, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2467"><picture><source media="(max-width: 600px)" srcset="assets/pr-wva-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-wva-dark.svg"><img src="assets/pr-wva-light.svg" width="100%" alt="AMD ROCm support for the Workload Variant Autoscaler nightly. Autoscaling CI. llm-d #2467, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2469"><picture><source media="(max-width: 600px)" srcset="assets/pr-wvaflows-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-wvaflows-dark.svg"><img src="assets/pr-wvaflows-light.svg" width="100%" alt="AMD ROCm WVA nightly workflows. Autoscaling CI. llm-d #2469, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2583"><picture><source media="(max-width: 600px)" srcset="assets/pr-keda-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-keda-dark.svg"><img src="assets/pr-keda-light.svg" width="100%" alt="AMD ROCm deploy script for the KEDA + EPP nightly. Autoscaling CI. llm-d #2583, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2153"><picture><source media="(max-width: 600px)" srcset="assets/pr-cache-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-cache-dark.svg"><img src="assets/pr-cache-light.svg" width="100%" alt="Persistent model cache component for AMD vLLM. Model serving. llm-d #2153, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2310"><picture><source media="(max-width: 600px)" srcset="assets/pr-modelid-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-modelid-dark.svg"><img src="assets/pr-modelid-light.svg" width="100%" alt="Match llm-d.ai/model-id to the served model name. Autoscaling. llm-d #2310, merged."></picture></a>
+  <a href="https://github.com/llm-d/llm-d/pull/2309"><picture><source media="(max-width: 600px)" srcset="assets/pr-cert-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pr-cert-dark.svg"><img src="assets/pr-cert-light.svg" width="100%" alt="Cover prometheus-operated in the Prometheus serving certificate. Monitoring. llm-d #2309, merged."></picture></a>
+</p>
 
 Plus three follow-up fixes and docs for the KEDA + EPP nightly: [#2659](https://github.com/llm-d/llm-d/pull/2659), [#2667](https://github.com/llm-d/llm-d/pull/2667), [#2707](https://github.com/llm-d/llm-d/pull/2707).
 
-</details>
-
 <details>
-<summary><b>Other upstream work</b>: External Secrets Operator, OpenTelemetry Collector, Open Model Initiative, and more</summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-upstream-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-upstream-dark.svg"><img src="assets/toggle-upstream-light.svg" width="95%" align="absmiddle" alt="Other upstream work: External Secrets Operator, OpenTelemetry Collector, Open Model Initiative, and more. Select to expand or collapse."></picture></summary>
 <br>
 
 Merged:
@@ -73,7 +69,7 @@ Community:
 - [MoRI in llm-d: P/D Disaggregation and Expert Parallelism for Long Context with GLM-5.3 on MI355X](https://llm-d.ai/blog/serving-long-context-workloads-with-llm-d-and-mori) (llm-d blog, November 2026, co-author)
 
 <details>
-<summary><strong>CNCF whitepaper initiatives and earlier writing</strong></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-writing-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-writing-dark.svg"><img src="assets/toggle-writing-light.svg" width="95%" align="absmiddle" alt="CNCF whitepaper initiatives and earlier writing: Sustainable AI, scheduling for cloud native AI, GitOps secrets, and tutorials. Select to expand or collapse."></picture></summary>
 <br>
 
 I contribute to ongoing community work on:

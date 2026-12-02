@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img" aria-label="Persistent model cache component for AMD vLLM. Model serving. llm-d pull request 2153, merged.">
+<title>Persistent model cache component for AMD vLLM. Model serving. llm-d pull request 2153, merged.</title>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.sec { fill: #c3cad3; }
+.muted { fill: #9198a1; }
+.accent { fill: #4493f8; }
+.ti { font-size: 15.5px; font-weight: 600; letter-spacing: -0.1px; }
+.ar { font-size: 13px; font-weight: 500; }
+.re { font-size: 12.5px; }
+.lg { font-size: 11.5px; font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="880" height="50" rx="12" fill="rgba(145,152,161,0.12)"/>
+<g transform="translate(18 17)" fill="none" stroke="#bf5af2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="3.5" r="2.1"/><circle cx="4" cy="12.5" r="2.1"/><circle cx="12.2" cy="8.6" r="2.1"/><path d="M4 5.6v4.8M4 5.6c0 2.6 2.6 3 6.1 3"/></g>
+<text class="ti" x="46" y="30.5">Persistent model cache component for AMD vLLM</text>
+<circle cx="582" cy="25" r="4" fill="#ff375f"/>
+<text class="ar sec" x="594" y="29.5">Model serving</text>
+<text class="mono re muted" x="840" y="29.5" text-anchor="end">llm-d #2153</text>
+<path d="M854 20l5 5-5 5" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
