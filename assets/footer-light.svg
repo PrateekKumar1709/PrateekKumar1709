@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 56" width="880" height="56" role="img" aria-label="200 OK. Stream complete.">
+<title>200 OK. Stream complete.</title>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.muted { fill: #57606a; }
+.faint { fill: #656d76; }
+.a1 { fill: #0f766e; }
+.a2 { fill: #4f46e5; }
+.a3 { fill: #b45309; }
+.lbl { font-size: 13px; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="lfbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient>
+<linearGradient id="lfac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<radialGradient id="lfgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4f46e5" stop-opacity="0.10"/><stop offset="1" stop-color="#4f46e5" stop-opacity="0"/></radialGradient>
+<clipPath id="lfclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="55" rx="14" fill="url(#lfbg)" stroke="#d0d7de"/>
+<circle cx="45" cy="28.0" r="5" fill="#1a7f37"/>
+<text class="mono lbl muted" x="57" y="32.5">200 OK</text>
+<text class="mono lbl faint" x="118.1" y="32.5">stream complete</text>
+<line x1="251.8" y1="28.0" x2="729.8" y2="28.0" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="6 10"/>
+<text class="mono lbl" x="745.8" y="32.5" style="fill:#0f766e">data: [DONE]</text>
+</svg>

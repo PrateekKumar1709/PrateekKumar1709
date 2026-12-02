@@ -8,18 +8,6 @@
 
 I work on the platform layer that LLM inference runs on. At AMD's AI Group that means the Kubernetes platform behind a multi-cloud GPU fleet: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for distributed LLM inference.
 
-**The question I keep coming back to: when a request is slow, can you see exactly where the time went?** In the request captured for the llm-d tracing article, the entire EPP orchestration took 0.295 ms of 3,146 ms.
-
-## <img src="assets/icon-trace.svg" width="22" height="22" align="absmiddle" alt=""> Follow one request
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/trace-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trace-dark.svg">
-    <img src="assets/trace-light.svg" width="100%" alt="A simplified trace waterfall of one inference request through llm-d. The root request span covers the whole request. EPP request_orchestration and the KV-cache index_lookup inside it are thin slivers: 0.295 ms of 3,146 ms in the published capture. The P/D proxy forward_request span contains prefill, with decode nested under it, and the vLLM engines emit llm_request spans. Bars are illustrative.">
-  </picture>
-</p>
-
 ## <img src="assets/icon-work.svg" width="22" height="22" align="absmiddle" alt=""> Selected work
 
 <p align="center">
@@ -116,6 +104,12 @@ Interested in **distributed inference, GPU platforms, model delivery, or cloud-n
 
 [Medium](https://medium.com/@prateek17) | [Website](https://prateekkumar1709.github.io/portfolio-website/) | [Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7194460474376114178)
 
-```
-data: [DONE]
-```
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" width="100%" alt="200 OK. Stream complete.">
+  </picture>
+</p>
+
+<!-- Tool logos: Simple Icons (CC0), CNCF artwork, and the Kueue and llm-d project repositories. All trademarks belong to their respective owners. -->
