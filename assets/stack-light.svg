@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 228" width="880" height="228" role="img" aria-label="Stack. Inference: llm-d, vLLM, KServe, KEDA, ROCm. Platform: Kubernetes, AWS, Terraform, Helm, Argo CD, GitHub Actions. Observability: OpenTelemetry, Prometheus, Grafana. Languages: Go, Python, Java, SQL, Shell">
+<title>Stack. Inference: llm-d, vLLM, KServe, KEDA, ROCm. Platform: Kubernetes, AWS, Terraform, Helm, Argo CD, GitHub Actions. Observability: OpenTelemetry, Prometheus, Grafana. Languages: Go, Python, Java, SQL, Shell</title>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.muted { fill: #57606a; }
+.faint { fill: #656d76; }
+.a1 { fill: #0f766e; } .a2 { fill: #4f46e5; } .a3 { fill: #b45309; }
+
+.rl { font-size: 12px; letter-spacing: 1.1px; font-weight: 600; }
+.ch { font-size: 13.5px; font-weight: 500; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient>
+<linearGradient id="sac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<radialGradient id="sgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4f46e5" stop-opacity="0.10"/><stop offset="1" stop-color="#4f46e5" stop-opacity="0"/></radialGradient>
+<clipPath id="sclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="227" rx="14" fill="url(#sbg)" stroke="#d0d7de"/>
+<text class="mono rl" x="40" y="50" style="fill:#0f766e">INFERENCE</text>
+<rect x="190" y="30" width="72" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="203" cy="45" r="3.2" fill="#0f766e"/><text class="ch" x="213" y="49.8">llm-d</text>
+<rect x="272" y="30" width="73" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="285" cy="45" r="3.2" fill="#0f766e"/><text class="ch" x="295" y="49.8">vLLM</text>
+<rect x="355" y="30" width="87" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="368" cy="45" r="3.2" fill="#0f766e"/><text class="ch" x="378" y="49.8">KServe</text>
+<rect x="452" y="30" width="75" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="465" cy="45" r="3.2" fill="#0f766e"/><text class="ch" x="475" y="49.8">KEDA</text>
+<rect x="537" y="30" width="73" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="550" cy="45" r="3.2" fill="#0f766e"/><text class="ch" x="560" y="49.8">ROCm</text>
+<text class="mono rl" x="40" y="94" style="fill:#4f46e5">PLATFORM</text>
+<rect x="190" y="74" width="117" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="203" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="213" y="93.8">Kubernetes</text>
+<rect x="317" y="74" width="65" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="330" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="340" y="93.8">AWS</text>
+<rect x="392" y="74" width="109" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="405" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="415" y="93.8">Terraform</text>
+<rect x="511" y="74" width="70" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="524" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="534" y="93.8">Helm</text>
+<rect x="591" y="74" width="94" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="604" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="614" y="93.8">Argo CD</text>
+<rect x="695" y="74" width="149" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="708" cy="89" r="3.2" fill="#4f46e5"/><text class="ch" x="718" y="93.8">GitHub Actions</text>
+<text class="mono rl" x="40" y="138" style="fill:#b45309">OBSERVABILITY</text>
+<rect x="190" y="118" width="142" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="203" cy="133" r="3.2" fill="#b45309"/><text class="ch" x="213" y="137.8">OpenTelemetry</text>
+<rect x="342" y="118" width="117" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="355" cy="133" r="3.2" fill="#b45309"/><text class="ch" x="365" y="137.8">Prometheus</text>
+<rect x="469" y="118" width="93" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="482" cy="133" r="3.2" fill="#b45309"/><text class="ch" x="492" y="137.8">Grafana</text>
+<text class="mono rl" x="40" y="182" style="fill:#0f766e">LANGUAGES</text>
+<rect x="190" y="162" width="54" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="203" cy="177" r="3.2" fill="#0f766e"/><text class="ch" x="213" y="181.8">Go</text>
+<rect x="254" y="162" width="85" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="267" cy="177" r="3.2" fill="#0f766e"/><text class="ch" x="277" y="181.8">Python</text>
+<rect x="349" y="162" width="70" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="362" cy="177" r="3.2" fill="#0f766e"/><text class="ch" x="372" y="181.8">Java</text>
+<rect x="429" y="162" width="65" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="442" cy="177" r="3.2" fill="#0f766e"/><text class="ch" x="452" y="181.8">SQL</text>
+<rect x="504" y="162" width="77" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="517" cy="177" r="3.2" fill="#0f766e"/><text class="ch" x="527" y="181.8">Shell</text>
+</svg>
