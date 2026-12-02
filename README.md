@@ -41,7 +41,7 @@ I work on the layer between a model and the GPUs that serve it: clusters, delive
 Plus three follow-up fixes and docs for the KEDA + EPP nightly: [#2659](https://github.com/llm-d/llm-d/pull/2659), [#2667](https://github.com/llm-d/llm-d/pull/2667), [#2707](https://github.com/llm-d/llm-d/pull/2707).
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-upstream-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-upstream-dark.svg"><img src="assets/toggle-upstream-light.svg" width="95%" align="absmiddle" alt="Other upstream work: External Secrets Operator, OpenTelemetry Collector, Open Model Initiative, and more. Select to expand or collapse."></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-upstream-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-upstream-dark.svg"><img src="assets/toggle-upstream-light.svg" width="93%" align="absmiddle" alt="Other upstream work: External Secrets Operator, OpenTelemetry Collector, Open Model Initiative, and more. Select to expand or collapse."></picture></summary>
 <br>
 
 Merged:
@@ -69,7 +69,7 @@ Community:
 - [MoRI in llm-d: P/D Disaggregation and Expert Parallelism for Long Context with GLM-5.3 on MI355X](https://llm-d.ai/blog/serving-long-context-workloads-with-llm-d-and-mori) (llm-d blog, November 2026, co-author)
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-writing-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-writing-dark.svg"><img src="assets/toggle-writing-light.svg" width="95%" align="absmiddle" alt="CNCF whitepaper initiatives and earlier writing: Sustainable AI, scheduling for cloud native AI, GitOps secrets, and tutorials. Select to expand or collapse."></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/toggle-writing-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toggle-writing-dark.svg"><img src="assets/toggle-writing-light.svg" width="93%" align="absmiddle" alt="CNCF whitepaper initiatives and earlier writing: Sustainable AI, scheduling for cloud native AI, GitOps secrets, and tutorials. Select to expand or collapse."></picture></summary>
 <br>
 
 I contribute to ongoing community work on:
