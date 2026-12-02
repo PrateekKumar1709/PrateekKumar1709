@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 324" width="880" height="324" role="img" aria-label="Technical toolkit. Inference and serving: llm-d, vLLM, KServe, ROCm, MoRI, RDMA. GPU platforms and delivery: Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm. Signals, data, and cloud: OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch, AWS. Code: Go, Python, Java.">
+<title>Technical toolkit. Inference and serving: llm-d, vLLM, KServe, ROCm, MoRI, RDMA. GPU platforms and delivery: Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm. Signals, data, and cloud: OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch, AWS. Code: Go, Python, Java.</title>
+<style>
+
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.muted { fill: #9da7b3; }
+.faint { fill: #8b949e; }
+.a1 { fill: #2dd4bf; }
+.a2 { fill: #818cf8; }
+.a3 { fill: #fbbf24; }
+
+.rl { font-size: 12px; letter-spacing: 1.1px; font-weight: 600; }
+.ch { font-size: 13.5px; font-weight: 500; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="dsbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+<linearGradient id="dsac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<radialGradient id="dsgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#818cf8" stop-opacity="0.22"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+<clipPath id="dsclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="323" rx="14" fill="url(#dsbg)" stroke="#30363d"/>
+<text class="mono rl" x="40" y="36" style="fill:#2dd4bf">INFERENCE AND SERVING</text>
+<rect x="40" y="48" width="72" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="53" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="63" y="67.8">llm-d</text>
+<rect x="122" y="48" width="73" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="135" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="145" y="67.8">vLLM</text>
+<rect x="205" y="48" width="87" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="218" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="228" y="67.8">KServe</text>
+<rect x="302" y="48" width="73" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="315" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="325" y="67.8">ROCm</text>
+<rect x="385" y="48" width="73" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="398" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="408" y="67.8">MoRI</text>
+<rect x="468" y="48" width="75" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="481" cy="63" r="3.2" fill="#2dd4bf"/><text class="ch" x="491" y="67.8">RDMA</text>
+<text class="mono rl" x="40" y="110" style="fill:#818cf8">GPU PLATFORMS AND DELIVERY</text>
+<rect x="40" y="122" width="117" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="53" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="63" y="141.8">Kubernetes</text>
+<rect x="167" y="122" width="109" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="180" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="190" y="141.8">Dragonfly</text>
+<rect x="286" y="122" width="75" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="299" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="309" y="141.8">KEDA</text>
+<rect x="371" y="122" width="77" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="384" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="394" y="141.8">Kueue</text>
+<rect x="458" y="122" width="94" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="471" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="481" y="141.8">Argo CD</text>
+<rect x="562" y="122" width="109" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="575" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="585" y="141.8">Terraform</text>
+<rect x="681" y="122" width="70" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="694" cy="137" r="3.2" fill="#818cf8"/><text class="ch" x="704" y="141.8">Helm</text>
+<text class="mono rl" x="40" y="184" style="fill:#fbbf24">SIGNALS, DATA, AND CLOUD</text>
+<rect x="40" y="196" width="142" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="53" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="63" y="215.8">OpenTelemetry</text>
+<rect x="192" y="196" width="117" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="205" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="215" y="215.8">Prometheus</text>
+<rect x="319" y="196" width="93" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="332" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="342" y="215.8">Grafana</text>
+<rect x="422" y="196" width="77" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="435" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="445" y="215.8">Kafka</text>
+<rect x="509" y="196" width="119" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="522" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="532" y="215.8">OpenSearch</text>
+<rect x="638" y="196" width="65" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="651" cy="211" r="3.2" fill="#fbbf24"/><text class="ch" x="661" y="215.8">AWS</text>
+<text class="mono rl" x="40" y="258" style="fill:#2dd4bf">CODE</text>
+<rect x="40" y="270" width="54" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="53" cy="285" r="3.2" fill="#2dd4bf"/><text class="ch" x="63" y="289.8">Go</text>
+<rect x="104" y="270" width="85" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="117" cy="285" r="3.2" fill="#2dd4bf"/><text class="ch" x="127" y="289.8">Python</text>
+<rect x="199" y="270" width="70" height="30" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="212" cy="285" r="3.2" fill="#2dd4bf"/><text class="ch" x="222" y="289.8">Java</text>
+</svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" role="img" aria-label="A simplified trace waterfall of one inference request through llm-d. The root request span covers the whole request. EPP request_orchestration and the KV-cache index_lookup inside it are thin slivers: 0.295 ms of 3,146 ms in the published capture. The P/D proxy forward_request span contains prefill, with decode nested under it, and the vLLM engines emit llm_request spans. Bars are illustrative.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 388" width="880" height="388" role="img" aria-label="A simplified trace waterfall of one inference request through llm-d. The root request span covers the whole request. EPP request_orchestration and the KV-cache index_lookup inside it are thin slivers: 0.295 ms of 3,146 ms in the published capture. The P/D proxy forward_request span contains prefill, with decode nested under it, and the vLLM engines emit llm_request spans. Bars are illustrative.">
 <title>A simplified trace waterfall of one inference request through llm-d. The root request span covers the whole request. EPP request_orchestration and the KV-cache index_lookup inside it are thin slivers: 0.295 ms of 3,146 ms in the published capture. The P/D proxy forward_request span contains prefill, with decode nested under it, and the vLLM engines emit llm_request spans. Bars are illustrative.</title>
 <style>
 
@@ -6,13 +6,16 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
 .muted { fill: #57606a; }
 .faint { fill: #656d76; }
-.a1 { fill: #0f766e; } .a2 { fill: #4f46e5; } .a3 { fill: #b45309; }
+.a1 { fill: #0f766e; }
+.a2 { fill: #4f46e5; }
+.a3 { fill: #b45309; }
 
 .h { font-size: 13px; }
 .c { font-size: 14px; font-weight: 600; }
 .ci { font-size: 13px; font-weight: 500; fill: #57606a; }
 .s { font-size: 12.5px; }
 .cap { font-size: 12.5px; }
+.ax { font-size: 11.5px; }
 .bar { transform-box: fill-box; transform-origin: left center; }
 .ph { animation: ph 10s linear infinite; }
 @keyframes ph { 0% { transform: translateX(0); opacity: 0; } 2% { transform: translateX(0); opacity: .9; } 62% { transform: translateX(608px); opacity: .9; } 66%,100% { transform: translateX(608px); opacity: 0; } }
@@ -52,12 +55,12 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-<linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient>
-<linearGradient id="tac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
-<radialGradient id="tgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4f46e5" stop-opacity="0.10"/><stop offset="1" stop-color="#4f46e5" stop-opacity="0"/></radialGradient>
-<clipPath id="tclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
+<linearGradient id="ltbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f6fb"/></linearGradient>
+<linearGradient id="ltac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<radialGradient id="ltgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4f46e5" stop-opacity="0.10"/><stop offset="1" stop-color="#4f46e5" stop-opacity="0"/></radialGradient>
+<clipPath id="ltclip"><rect x="0.5" y="0.5" width="879" height="100%" rx="14"/></clipPath>
 </defs>
-<rect x="0.5" y="0.5" width="879" height="391" rx="14" fill="url(#tbg)" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="879" height="387" rx="14" fill="url(#ltbg)" stroke="#d0d7de"/>
 <text class="mono h a1" x="40" y="42">trace</text>
 <text class="mono h muted" x="92" y="42">one inference request through llm-d</text>
 <text class="mono h faint" x="840" y="42" text-anchor="end">one trace_id, end to end</text>
@@ -97,7 +100,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text class="mono s l6" x="320.0" y="307.5" style="fill:#ffffff;font-weight:600">llm_request</text>
 <rect class="ph" x="231" y="62" width="2" height="264" fill="#1f2328" opacity="0"/>
 <line x1="232" y1="328" x2="840" y2="328" stroke="#d0d7de"/>
-<text class="mono faint" style="font-size:11.5px" x="232" y="344">request in</text>
-<text class="mono faint" style="font-size:11.5px" x="840" y="344" text-anchor="end">last token out</text>
+<text class="mono faint ax" x="232" y="344">request in</text>
+<text class="mono faint ax" x="840" y="344" text-anchor="end">last token out</text>
 <text class="cap muted" x="40" y="374">Simplified from the llm-d tracing article I co-authored. Bars are illustrative; the timing is from its captured request.</text>
 </svg>
