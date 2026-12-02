@@ -15,7 +15,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <rect width="280" height="258" rx="16" fill="rgba(145,152,161,0.12)"/>
-<rect x="24.0" y="28" width="232.0" height="7" rx="3.5" fill="#5e5ce6"/><rect x="33.3" y="39" width="51.0" height="7" rx="3.5" fill="#bf5af2"/><rect x="84.3" y="50" width="78.9" height="7" rx="3.5" fill="#ff375f"/><rect x="163.2" y="61" width="83.5" height="7" rx="3.5" fill="#ff9f0a"/>
+<rect x="24.0" y="28" width="232.0" height="7" rx="3.5" fill="#8583f2"/><rect x="33.3" y="39" width="51.0" height="7" rx="3.5" fill="#c391f5"/><rect x="84.3" y="50" width="78.9" height="7" rx="3.5" fill="#fa829d"/><rect x="163.2" y="61" width="83.5" height="7" rx="3.5" fill="#fbb35e"/>
 <text class="ti" x="24" y="96">Tracing the</text>
 <text class="ti" x="24" y="121">request path</text>
 <text class="bo sec" x="24" y="154">Co-authored the llm-d tracing article</text>
