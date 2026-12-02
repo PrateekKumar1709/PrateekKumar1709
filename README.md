@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I work on **AI infrastructure**: the platform layer that LLM inference runs on. At AMD's AI Group that means the Kubernetes platform behind a **multi-cloud GPU fleet**: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for **distributed LLM inference**, where my work covers request tracing, autoscaling CI, and serving on AMD GPUs.
+At AMD's AI Group, I work on the Kubernetes platform behind a **multi-cloud GPU fleet**: GitOps delivery, observability, secrets management, and model and image caching. Upstream, I contribute to [llm-d](https://github.com/llm-d/llm-d), an open-source, Kubernetes-native stack for **distributed LLM inference**.
 
 ## <img src="assets/icon-work.svg" width="22" height="22" align="absmiddle" alt=""> Selected work
 
@@ -22,7 +22,7 @@ I work on **AI infrastructure**: the platform layer that LLM inference runs on. 
 <summary><b>llm-d</b>: 11 merged pull requests across three repositories</summary>
 <br>
 
-| Area | Pull request | Repository |
+| Area | Pull request | Repo |
 | --- | --- | --- |
 | Tracing | [Add OpenTelemetry tracing to the coordinator](https://github.com/llm-d/llm-d-router/pull/2975) (Go) | `llm-d-router` |
 | Nightly CI | [Reusable nightly e2e workflow for the AMD ROCm cluster](https://github.com/llm-d/llm-d-infra/pull/243) | `llm-d-infra` |

@@ -24,7 +24,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 </style>
 <rect width="880" height="336" rx="20" fill="rgba(129,139,152,0.10)"/>
 <text class="nm" x="48" y="58">Prateek Kumar</text>
-<text class="mono rq muted" x="832" y="57" text-anchor="end">POST /v1/chat/completions</text>
 <text class="hl" x="48" y="146"><tspan class="w" style="animation-delay:0.25s">AI </tspan><tspan class="w" style="animation-delay:0.36s">infrastructure </tspan><tspan class="w" style="animation-delay:0.47s">for </tspan></text>
 <text class="hl" x="48" y="196"><tspan class="w" style="animation-delay:0.58s">distributed </tspan><tspan class="w" style="animation-delay:0.69s">LLM </tspan><tspan class="w" style="animation-delay:0.80s">inference. </tspan></text>
 <g class="fd" style="animation-delay:1.06s"><text class="sb sec" x="48" y="240">GPU fleet platforms, request tracing, autoscaling, and long-context serving.</text></g>

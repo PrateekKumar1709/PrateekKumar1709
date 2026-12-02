@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 122" width="150" height="122" role="img" aria-label="Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.">
 <title>Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.</title>
 <style>
 
@@ -28,15 +28,15 @@
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <g class="L">
-<rect width="150" height="150" rx="14" fill="rgba(129,139,152,0.10)"/>
+<rect width="150" height="122" rx="14" fill="rgba(129,139,152,0.10)"/>
 <text class="ti" x="15" y="36">Tracing the</text>
 <text class="ti" x="15" y="56">request path</text>
-<text class="cta accent" x="15" y="132">Article ›</text>
+<text class="cta accent" x="15" y="104">Article ›</text>
 </g>
 <g class="D">
-<rect width="150" height="150" rx="14" fill="rgba(145,152,161,0.12)"/>
+<rect width="150" height="122" rx="14" fill="rgba(145,152,161,0.12)"/>
 <text class="ti" x="15" y="36">Tracing the</text>
 <text class="ti" x="15" y="56">request path</text>
-<text class="cta accent" x="15" y="132">Article ›</text>
+<text class="cta accent" x="15" y="104">Article ›</text>
 </g>
 </svg>
