@@ -1,6 +1,7 @@
-# Asset credits
+# Profile asset credits
 
-- Original banner composition, diagram, badge layouts, and profile copy prepared for Prateek Kumar.
-- Line icons: **Lucide**, ISC license, https://lucide.dev/ and https://github.com/lucide-icons/lucide . The relevant license is included in **assets/LICENSE-LUCIDE.txt**.
-- Selected technology logos reused from the supplied portfolio: Kubernetes, Helm, Terraform, Prometheus, Grafana, Python, and Apache Kafka. These marks belong to their respective projects/owners. They identify technologies used and do not imply endorsement.
-- The remaining technology badges use Lucide category icons with text labels, rather than invented project logos.
+- Original layout, diagrams, carousel composition, and copy prepared for Prateek Kumar.
+- Line icons: Lucide, ISC license. https://lucide.dev/ . License: assets/LICENSE-LUCIDE.txt.
+- Project marks: llm-d, vLLM, KServe, AMD, Kubernetes, Kueue, Argo CD, Terraform, Python, Prometheus, Grafana, and Kafka. Reused from the supplied portfolio to identify technologies; marks belong to their respective owners and do not imply endorsement.
+- Display lettering: Manrope, by Mikhail Sharanda and contributors, SIL Open Font License 1.1. https://github.com/google/fonts/tree/main/ofl/manrope . License: assets/LICENSE-MANROPE.txt.
+- Other toolkit marks use Lucide category icons alongside explicit text labels.

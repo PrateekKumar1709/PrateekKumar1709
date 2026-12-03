@@ -5,98 +5,59 @@
   <img src="./assets/banner-light.svg" alt="Prateek Kumar — AI infrastructure engineer. Distributed inference connects request routing, prefill and decode GPUs, RDMA, Kubernetes autoscaling, and peer-to-peer model caching." width="1280">
 </picture>
 
-[About](#about) · [Projects](#projects) · [Open source](#open-source) · [Writing](#writing) · [Connect](#connect)
+[About](#about) · [Toolkit](#toolkit) · [Projects](#projects) · [Open source](#open-source) · [Writing](#writing) · [Connect](#connect)
 
 <a name="about"></a>
 
-## <img src="./assets/icon-connect.svg" width="24" height="24" alt=""> A little about me
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-about-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-about-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-about-dark.svg">  <img src="./assets/heading-about-light.svg" width="1280" alt="About"></picture></h2>
+
+Staff Software Engineer at AMD, building GPU platforms and distributed inference systems. I bring hands-on systems depth, end-to-end ownership, and an upstream mindset.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/expertise-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/expertise-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/expertise-dark.svg">
+  <img src="./assets/expertise-light.svg" width="1280" alt="Expertise in serving systems, GPU platforms, reusable engineering, and upstream collaboration.">
+</picture>
+
+<a name="toolkit"></a>
+
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-toolkit-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-toolkit-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-toolkit-dark.svg">  <img src="./assets/heading-toolkit-light.svg" width="1280" alt="Technical toolkit"></picture></h2>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/skills-carousel-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="./assets/skills-carousel-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-carousel-dark.svg">
-  <img align="right" src="./assets/skills-carousel-light.svg" width="38%" alt="Skills carousel: distributed inference with llm-d, vLLM, KServe, ROCm, MoRI and RDMA; platforms with Kubernetes, Dragonfly, KEDA, Kueue, Argo CD and Terraform; systems tooling with Go, Python, OpenTelemetry, Prometheus, Grafana and Kafka. The full list is available below.">
+  <img src="./assets/skills-carousel-light.svg" width="1280" alt="Auto-rotating skills carousel. Inference: llm-d, vLLM, KServe, ROCm, MoRI, RDMA. Platforms: Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform. Systems: Go, Python, OpenTelemetry, Prometheus, Grafana, Kafka. A static full toolkit is available below.">
 </picture>
-
-I'm **Prateek**, a **Staff Software Engineer at AMD**, based in New York. I work where **GPU systems, Kubernetes, and distributed inference** meet.
-
-I'm drawn to what happens between layers: a cache that changes a routing decision, a network that limits a serving plan, or a scheduler that leaves usable GPUs out of reach. I like tracing those interactions until the system makes sense.
-
-My background spans backend software, ML platforms, and GPU infrastructure. That gives me a broad view of a system, from the API and delivery workflow to the compute and signals underneath it.
-
-### What I bring
-
-- **Systems thinking.** I look at routing, caching, scheduling, and the fabric together. The interesting failures usually cross a boundary.
-- **Hands-on ownership.** I enjoy turning an ambiguous problem into a design, writing the implementation, and staying involved once it is running.
-- **A platform mindset.** I build shared capabilities that other teams can understand, adopt, and operate without depending on the original author.
-- **Upstream collaboration.** I like working through designs with maintainers, fixing shared layers, and writing down what we learn.
-
-I'm especially interested in **inference efficiency, KV-cache movement, GPU scheduling, and model delivery**. I'm continuing to go deeper into the interactions between those systems.
 
 <details>
 <summary><strong>Explore the full toolkit</strong></summary>
 
-**Inference**
-
-<p>
-  <a href="https://llm-d.ai/"><img src="./assets/badge-llmd.svg" alt="llm-d" height="32"></a>
-  <a href="https://docs.vllm.ai/"><img src="./assets/badge-vllm.svg" alt="vLLM" height="32"></a>
-  <a href="https://kserve.github.io/website/"><img src="./assets/badge-kserve.svg" alt="KServe" height="32"></a>
-  <a href="https://rocm.docs.amd.com/"><img src="./assets/badge-rocm.svg" alt="AMD ROCm" height="32"></a>
-  <a href="https://github.com/ROCm/mori"><img src="./assets/badge-mori.svg" alt="MoRI" height="32"></a>
-  <a href="https://github.com/ROCm/mori"><img src="./assets/badge-rdma.svg" alt="RDMA" height="32"></a>
-</p>
-
-**GPU platforms**
-
-<p>
-  <a href="https://kubernetes.io/"><img src="./assets/badge-kubernetes.svg" alt="Kubernetes" height="32"></a>
-  <a href="https://d7y.io/"><img src="./assets/badge-dragonfly.svg" alt="Dragonfly" height="32"></a>
-  <a href="https://keda.sh/"><img src="./assets/badge-keda.svg" alt="KEDA" height="32"></a>
-  <a href="https://kueue.sigs.k8s.io/"><img src="./assets/badge-kueue.svg" alt="Kueue" height="32"></a>
-  <a href="https://argo-cd.readthedocs.io/"><img src="./assets/badge-argocd.svg" alt="Argo CD" height="32"></a>
-  <a href="https://developer.hashicorp.com/terraform"><img src="./assets/badge-terraform.svg" alt="Terraform" height="32"></a>
-  <a href="https://helm.sh/"><img src="./assets/badge-helm.svg" alt="Helm" height="32"></a>
-</p>
-
-**Signals and data**
-
-<p>
-  <a href="https://opentelemetry.io/"><img src="./assets/badge-otel.svg" alt="OpenTelemetry" height="32"></a>
-  <a href="https://prometheus.io/"><img src="./assets/badge-prometheus.svg" alt="Prometheus" height="32"></a>
-  <a href="https://grafana.com/"><img src="./assets/badge-grafana.svg" alt="Grafana" height="32"></a>
-  <a href="https://kafka.apache.org/"><img src="./assets/badge-kafka.svg" alt="Kafka" height="32"></a>
-  <a href="https://opensearch.org/"><img src="./assets/badge-opensearch.svg" alt="OpenSearch" height="32"></a>
-</p>
-
-**Code and cloud**
-
-<p>
-  <a href="https://go.dev/"><img src="./assets/badge-go.svg" alt="Go" height="32"></a>
-  <a href="https://www.python.org/"><img src="./assets/badge-python.svg" alt="Python" height="32"></a>
-  <a href="https://dev.java/"><img src="./assets/badge-java.svg" alt="Java" height="32"></a>
-  <a href="https://aws.amazon.com/"><img src="./assets/badge-aws.svg" alt="AWS" height="32"></a>
-</p>
+**Inference:** llm-d, vLLM, KServe, AMD ROCm, MoRI, RDMA  
+**GPU platforms:** Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm  
+**Signals and data:** OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch  
+**Code and cloud:** Go, Python, Java, AWS
 
 </details>
 
 <a name="projects"></a>
 
-## <img src="./assets/icon-projects.svg" width="24" height="24" alt=""> Things I'm building
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-projects-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-projects-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-projects-dark.svg">  <img src="./assets/heading-projects-light.svg" width="1280" alt="Projects"></picture></h2>
 
 ### <img src="./assets/icon-fleet.svg" width="24" height="24" alt=""> [Cloak](https://github.com/PrateekKumar1709/cloak)
 
-**Useful cloud AI without handing over every piece of context.** A Go privacy gateway built for the AMD Lemonade Developer Challenge. Cloak detects and pseudonymizes sensitive context locally, restores it in streaming responses, and can keep sensitive OpenAI-compatible requests on the device through Lemonade.
+**A local privacy gateway for cloud AI.** Built in Go for the AMD Lemonade Developer Challenge. Detects and pseudonymizes sensitive context, restores it in streaming responses, and routes sensitive OpenAI-compatible requests to local Lemonade models.
 
 ### <img src="./assets/icon-upstream.svg" width="24" height="24" alt=""> [PolicyGuard](https://github.com/PrateekKumar1709/policyguard)
 
-**Make an agent's permissions and decisions inspectable.** An MCP project exploring policy validation, trust levels, audit history, and incident tracking, with Kubernetes packaging and a working kagent integration.
+**Inspectable permissions for AI agents.** An MCP project for policy validation, trust levels, audit history, and incident tracking, packaged for Kubernetes with a working kagent integration.
 
 <a name="open-source"></a>
 
-## <img src="./assets/icon-upstream.svg" width="24" height="24" alt=""> Built in the open
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-open-source-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark.svg">  <img src="./assets/heading-open-source-light.svg" width="1280" alt="Open source"></picture></h2>
 
-**llm-d** is where much of my inference work meets the community. I contribute across **AMD enablement, model caching, autoscaling validation, and request tracing**. I enjoy the work of making an integration easier for the next person to run, debug, and maintain.
+I contribute to **llm-d** across AMD enablement, model caching, autoscaling validation, and request tracing. My focus is making the serving stack easier to run, debug, and maintain.
 
 A few places to look:
 
@@ -124,7 +85,7 @@ More **llm-d** work includes [reusable AMD nightly orchestration](https://github
 
 <a name="writing"></a>
 
-## <img src="./assets/icon-writing.svg" width="24" height="24" alt=""> Notes from the stack
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-writing-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-writing-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-writing-dark.svg">  <img src="./assets/heading-writing-light.svg" width="1280" alt="Writing"></picture></h2>
 
 I write to make complicated systems easier to reason about. Recent co-authored pieces:
 
@@ -142,15 +103,10 @@ External Secrets Operator, Vault, Argo CD, KEDA, buildpacks, and vClusters. Brow
 
 <a name="connect"></a>
 
-## <img src="./assets/icon-connect.svg" width="24" height="24" alt=""> Let's compare notes
+<h2><picture>  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/heading-connect-dark-mobile.svg">  <source media="(max-width: 600px)" srcset="./assets/heading-connect-light-mobile.svg">  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-connect-dark.svg">  <img src="./assets/heading-connect-light.svg" width="1280" alt="Let’s connect"></picture></h2>
 
 If you're thinking about **distributed inference, GPU platforms, model delivery, or cloud-native AI**, I'd enjoy comparing notes.
 
-<p>
-  <a href="https://www.linkedin.com/in/prateek1709/"><img src="./assets/badge-linkedin.svg" alt="Connect on LinkedIn" height="34"></a>
-  <a href="https://github.com/search?q=author%3APrateekKumar1709+is%3Apr&type=pullrequests"><img src="./assets/badge-contributions.svg" alt="Browse my upstream contributions" height="34"></a>
-  <a href="https://medium.com/@prateek17"><img src="./assets/badge-medium.svg" alt="Read on Medium" height="34"></a>
-  <a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7194460474376114178"><img src="./assets/badge-newsletter.svg" alt="Visit my LinkedIn newsletter" height="34"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/prateek1709/) · [GitHub contributions](https://github.com/search?q=author%3APrateekKumar1709+is%3Apr&type=pullrequests) · [Medium](https://medium.com/@prateek17) · [Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7194460474376114178)
 
 [Personal site](https://prateekkumar1709.github.io/portfolio-website/)
