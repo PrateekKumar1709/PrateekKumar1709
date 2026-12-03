@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 258" width="280" height="258" role="img" aria-label="Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 232" width="280" height="232" role="img" aria-label="Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.">
 <title>Tracing the request path. Co-authored the llm-d tracing article and added OpenTelemetry tracing to the llm-d coordinator in Go.</title>
 <style>
 
@@ -14,12 +14,11 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect width="280" height="258" rx="16" fill="rgba(129,139,152,0.10)"/>
-<rect x="24.0" y="28" width="232.0" height="7" rx="3.5" fill="#7371e6"/><rect x="33.3" y="39" width="51.0" height="7" rx="3.5" fill="#b377e6"/><rect x="84.3" y="50" width="78.9" height="7" rx="3.5" fill="#f26d8d"/><rect x="163.2" y="61" width="83.5" height="7" rx="3.5" fill="#f5a340"/>
-<text class="ti" x="24" y="96">Tracing the</text>
-<text class="ti" x="24" y="121">request path</text>
-<text class="bo sec" x="24" y="154">Co-authored the llm-d tracing article</text>
-<text class="bo sec" x="24" y="174">and added OpenTelemetry tracing to</text>
-<text class="bo sec" x="24" y="194">the llm-d coordinator in Go.</text>
-<text class="cta accent" x="24" y="232">Read the article ›</text>
+<rect width="280" height="232" rx="16" fill="rgba(129,139,152,0.10)"/>
+<text class="ti" x="24" y="52">Tracing the</text>
+<text class="ti" x="24" y="77">request path</text>
+<text class="bo sec" x="24" y="110">Co-authored the llm-d tracing article</text>
+<text class="bo sec" x="24" y="130">and added OpenTelemetry tracing to</text>
+<text class="bo sec" x="24" y="150">the llm-d coordinator in Go.</text>
+<text class="cta accent" x="24" y="206">Read the article ›</text>
 </svg>

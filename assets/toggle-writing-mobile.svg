@@ -34,21 +34,21 @@
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <g class="L">
-<rect x="0.75" y="0.75" width="354.5" height="106.5" rx="13" fill="#7371e6" fill-opacity="0.08" stroke="#7371e6" stroke-opacity="0.38" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="354.5" height="106.5" rx="13" fill="rgba(129,139,152,0.10)" stroke="rgba(129,139,152,0.34)" stroke-width="1.5"/>
 <text class="ti" x="18" y="31">CNCF whitepaper initiatives and</text>
 <text class="ti" x="18" y="51">earlier writing</text>
 <text class="su sec" x="18" y="69">Sustainable AI, scheduling for cloud native</text>
 <text class="su sec" x="18" y="86">AI, GitOps secrets, and tutorials</text>
-<circle cx="322" cy="54.0" r="16" fill="#7371e6"/>
-<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="up" d="M317 51.5l5 -5 5 5"/><path class="dn" d="M317 56.5l5 5 5 -5"/></g>
+<circle cx="322" cy="54.0" r="16" fill="rgba(129,139,152,0.12)"/>
+<g fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="up" d="M317 51.5l5 -5 5 5"/><path class="dn" d="M317 56.5l5 5 5 -5"/></g>
 </g>
 <g class="D">
-<rect x="0.75" y="0.75" width="354.5" height="106.5" rx="13" fill="#8583f2" fill-opacity="0.16" stroke="#8583f2" stroke-opacity="0.38" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="354.5" height="106.5" rx="13" fill="rgba(145,152,161,0.12)" stroke="rgba(145,152,161,0.28)" stroke-width="1.5"/>
 <text class="ti" x="18" y="31">CNCF whitepaper initiatives and</text>
 <text class="ti" x="18" y="51">earlier writing</text>
 <text class="su sec" x="18" y="69">Sustainable AI, scheduling for cloud native</text>
 <text class="su sec" x="18" y="86">AI, GitOps secrets, and tutorials</text>
-<circle cx="322" cy="54.0" r="16" fill="#8583f2"/>
-<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="up" d="M317 51.5l5 -5 5 5"/><path class="dn" d="M317 56.5l5 5 5 -5"/></g>
+<circle cx="322" cy="54.0" r="16" fill="rgba(145,152,161,0.14)"/>
+<g fill="none" stroke="#4493f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="up" d="M317 51.5l5 -5 5 5"/><path class="dn" d="M317 56.5l5 5 5 -5"/></g>
 </g>
 </svg>

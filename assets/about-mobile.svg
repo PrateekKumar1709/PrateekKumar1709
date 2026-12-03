@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210" role="img" aria-label="Serving systems: Routing, KV-cache movement, and model delivery. GPU platforms: Kubernetes, scheduling, and elastic capacity. Shared engineering: Reusable interfaces, operability, and upstream collaboration.">
+<title>Serving systems: Routing, KV-cache movement, and model delivery. GPU platforms: Kubernetes, scheduling, and elastic capacity. Shared engineering: Reusable interfaces, operability, and upstream collaboration.</title>
+<style>
+
+.L text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+.L .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.L .sec { fill: #3d444d; }
+.L .muted { fill: #59636e; }
+.L .accent { fill: #0969da; }
+.L .ti { font-size: 16.5px; font-weight: 600; letter-spacing: -0.2px; }
+.L .de { font-size: 13.5px; }
+
+
+.D text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+.D .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+.D .sec { fill: #c3cad3; }
+.D .muted { fill: #9198a1; }
+.D .accent { fill: #4493f8; }
+.D .ti { font-size: 16.5px; font-weight: 600; letter-spacing: -0.2px; }
+.D .de { font-size: 13.5px; }
+
+.D { display: none; }
+@media (prefers-color-scheme: dark) { .D { display: inline; } .L { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="L">
+<g transform="translate(0 2)" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></g><text class="ti" x="36" y="20">Serving systems</text>
+<text class="de sec" x="36" y="42">Routing, KV-cache movement, and model delivery.</text>
+<g transform="translate(0 69)" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.500" width="5" height="5" rx=".8"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g><text class="ti" x="36" y="87">GPU platforms</text>
+<text class="de sec" x="36" y="109">Kubernetes, scheduling, and elastic capacity.</text>
+<g transform="translate(0 136)" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5.500" r="2.300"/><circle cx="6" cy="18.500" r="2.300"/><circle cx="18" cy="18.500" r="2.300"/><path d="M6 7.800v8.400M18 16.200V10a3 3 0 0 0-3-3h-3.500M13.500 4.500 11 7l2.500 2.500"/></g><text class="ti" x="36" y="154">Shared engineering</text>
+<text class="de sec" x="36" y="176">Reusable interfaces, operability, and upstream</text>
+<text class="de sec" x="36" y="195">collaboration.</text>
+</g>
+<g class="D">
+<g transform="translate(0 2)" fill="none" stroke="#4493f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></g><text class="ti" x="36" y="20">Serving systems</text>
+<text class="de sec" x="36" y="42">Routing, KV-cache movement, and model delivery.</text>
+<g transform="translate(0 69)" fill="none" stroke="#4493f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.500" width="5" height="5" rx=".8"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g><text class="ti" x="36" y="87">GPU platforms</text>
+<text class="de sec" x="36" y="109">Kubernetes, scheduling, and elastic capacity.</text>
+<g transform="translate(0 136)" fill="none" stroke="#4493f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5.500" r="2.300"/><circle cx="6" cy="18.500" r="2.300"/><circle cx="18" cy="18.500" r="2.300"/><path d="M6 7.800v8.400M18 16.200V10a3 3 0 0 0-3-3h-3.500M13.500 4.500 11 7l2.500 2.500"/></g><text class="ti" x="36" y="154">Shared engineering</text>
+<text class="de sec" x="36" y="176">Reusable interfaces, operability, and upstream</text>
+<text class="de sec" x="36" y="195">collaboration.</text>
+</g>
+</svg>

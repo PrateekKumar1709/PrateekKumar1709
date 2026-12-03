@@ -2,14 +2,21 @@
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Prateek Kumar. AI infrastructure for distributed LLM inference. GPU fleet platforms, request tracing, autoscaling, and long-context serving. Senior Member of Technical Staff, AMD AI Group. llm-d contributor. New York.">
+    <img src="assets/hero-light.svg" width="100%" alt="Prateek Kumar. AI infrastructure engineer. GPU platforms. Distributed inference. Built with an upstream mindset. Staff Software Engineer, AMD. llm-d contributor. New York.">
   </picture>
 </p>
 
-I work on the layer between a model and the GPUs that serve it: clusters, delivery pipelines, caches, and telemetry.
+Staff Software Engineer at AMD, building GPU platforms and distributed inference systems. I bring hands-on systems depth, end-to-end ownership, and an upstream mindset.
 
-- **At AMD's AI Group**, that is the Kubernetes platform behind a multi-cloud GPU fleet: GitOps delivery, observability, secrets management, and model and image caching.
-- **In [llm-d](https://github.com/llm-d/llm-d)**, the open-source stack for distributed LLM inference, I work on request tracing, autoscaling CI, and serving on AMD GPUs.
+Distributed inference connects request routing, prefill and decode GPUs, RDMA, Kubernetes autoscaling, and peer-to-peer model caching.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+    <img src="assets/about-light.svg" width="100%" alt="Serving systems: Routing, KV-cache movement, and model delivery. GPU platforms: Kubernetes, scheduling, and elastic capacity. Shared engineering: Reusable interfaces, operability, and upstream collaboration.">
+  </picture>
+</p>
 
 <br>
 
