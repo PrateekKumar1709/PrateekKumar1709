@@ -34,9 +34,9 @@ Staff Software Engineer at AMD, building GPU platforms and distributed inference
 <details>
 <summary><strong>Explore the full toolkit</strong></summary>
 
-**Inference:** llm-d, vLLM, KServe, AMD ROCm, MoRI, RDMA  
-**GPU platforms:** Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm  
-**Signals and data:** OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch  
+**Inference:** llm-d, vLLM, KServe, AMD ROCm, MoRI, RDMA<br>
+**GPU platforms:** Kubernetes, Dragonfly, KEDA, Kueue, Argo CD, Terraform, Helm<br>
+**Signals and data:** OpenTelemetry, Prometheus, Grafana, Kafka, OpenSearch<br>
 **Code and cloud:** Go, Python, Java, AWS
 
 </details>
